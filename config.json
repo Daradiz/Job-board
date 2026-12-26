@@ -1,0 +1,34 @@
+{
+  "max_age_days": 7,
+  "titles_include": ["\\bqa\\b", "quality assurance", "\\btester\\b", "test engineer", "software testing", "technical support", "support engineer", "support specialist", "support agent", "support associate", "helpdesk", "help desk", "it support", "service desk", "customer support", "customer service", "customer success", "customer care", "client success", "onboarding", "implementation", "business analyst", "\\buat\\b", "\\bkyc\\b", "product operations", "solutions? consultant", "integration specialist"],
+  "titles_exclude": ["senior", "\\bsr\\b", "\\blead\\b", "principal", "\\bstaff\\b", "head of", "director", "vice president", "\\bvp\\b", "chief", "manager", "architect", "\\bsales\\b", "account executive", "sdet", "automation engineer", "software engineer", "developer"],
+  "blocked_companies": [],
+  "eligible_terms": ["worldwide", "anywhere", "global", "africa", "nigeria", "emea", "work from anywhere", "any location", "international"],
+  "non_eligible_locations": ["united states", "usa", "us", "u.s.", "canada", "united kingdom", "uk", "latin america", "latam", "apac", "asia", "australia", "new zealand", "india", "philippines", "brazil", "mexico", "argentina", "colombia", "germany", "netherlands", "france", "spain", "poland", "europe", "eu"],
+  "skills": ["manual testing", "test cases", "test case", "regression", "exploratory", "smoke testing", "uat", "user acceptance", "postman", "api testing", "defect", "bug", "jira", "sql", "agile", "scrum", "kyc", "fintech", "payments", "implementation", "onboarding", "customer support", "customer success", "zendesk", "crm", "saas", "documentation", "requirements", "acceptance criteria", "qa", "testing", "helpdesk", "troubleshooting"],
+  "sources": {
+    "enabled": ["remotive", "remoteok", "wwr", "arbeitnow", "jobicy", "himalayas"],
+    "remotive_categories": ["qa", "customer-support"],
+    "jobicy_tags": ["qa", "support"],
+    "wwr_feeds": ["https://weworkremotely.com/categories/remote-customer-support-jobs.rss", "https://weworkremotely.com/remote-jobs.rss"],
+    "himalayas_pages": 3
+  },
+  "companies": {
+    "greenhouse": ["remotecom", "gitlab"],
+    "lever": ["weloglobal"],
+    "ashby": ["zapier", "deel", "ashby"],
+    "workable": ["supportyourapp", "runware"]
+  },
+  "profile": {
+    "name": "Anita",
+    "portfolio": "https://anita-ene.lovable.app",
+    "goal": 3,
+    "pitch": {
+      "QA": "Most recently I tested a SaaS benefits platform, covering functional, regression and exploratory testing, AI document-extraction workflows and defect reports with clear reproduction steps. Before that I did manual and Postman API testing on a Temenos T24 core banking rollout.",
+      "Implementation": "I have worked on a Temenos T24 core banking implementation, onboarded customers onto CRM and POS platforms, and most recently tested and supported implementation for a SaaS benefits platform.",
+      "Customer success": "I have onboarded customers onto CRM and POS platforms, traced reported issues back to the workflow behind them, and most recently did product implementation and QA for a SaaS platform.",
+      "Tech support": "I have helped customers through CRM and POS platforms, investigated reported issues down to their cause, and most recently did product implementation and QA for a SaaS platform.",
+      "Compliance": "I have tested identity-verification and KYC journeys, checking validation, error handling and the clarity of what users see at each step."
+    }
+  }
+}
