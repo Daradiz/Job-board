@@ -1,50 +1,69 @@
 {
- "generated": "2026-12-31T00:24:39Z",
+ "generated": "2026-12-31T14:09:19Z",
  "jobs": [
   {
-   "id": "cbbdec017588",
-   "source": "Arbeitnow",
+   "id": "25f0205115de",
+   "source": "Himalayas",
    "src_kind": "board",
-   "title": "Technical Support Engineer, L2",
-   "company": "Lemonway",
-   "location": "Remote, Poste à distance",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
-   "posted": "2026-12-30T15:51:24Z",
+   "title": "Quality Assurance Engineer",
+   "company": "Hupo",
+   "location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+   "url": "https://himalayas.app/companies/hupo/jobs/quality-assurance-engineer?utm_source=api",
+   "posted": "2026-12-31T12:40:07Z",
    "age": 0,
-   "kind": "Tech support",
+   "kind": "QA",
    "elig": "check",
    "hits": [
-    "postman",
-    "sql",
-    "kyc",
-    "onboarding",
-    "zendesk",
-    "documentation"
+    "regression",
+    "defect",
+    "qa",
+    "testing"
    ],
-   "match": 90,
-   "excerpt": "Lemonway est un établissement de paiement européen qui accompagne des marketplaces, plateformes de financement participatif et e-commerçants dans la gestion de leurs paiements, wallets et parcours KYC. Au sein de l’équipe Customer Services, le support L2 prend en charge les demandes techniques complexes qui nécessitent une investigation approfondie. L’équipe",
+   "match": 70,
+   "excerpt": "About Hupo We are an AI-native start-up building sales enablement products in the banking, financial services, and insurance industry; already trusted by dozens of enterprise customers (including Fortune 500 companies). Role at a Glance Title: QA Automation Engineer - AI Team: Engineering Employment Type: Full-time Location: Remote (APAC) Why This Role Matte",
    "new": true
   },
   {
-   "id": "06b2c03bfb9b",
-   "source": "Jobicy",
+   "id": "5605ecc8db23",
+   "source": "Remote OK",
    "src_kind": "board",
-   "title": "Service Desk/System Administrator",
-   "company": "Playson",
-   "location": "Ukraine",
-   "url": "https://jobicy.com/jobs/173290-service-desk-system-administrator-2",
-   "posted": "2026-12-30T00:26:03Z",
+   "title": "$6K Monthly Customer Service Agent",
+   "company": "LaBottega USA",
+   "location": "",
+   "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
+   "posted": "2026-12-23T16:19:41Z",
+   "age": 7,
+   "kind": "Customer success",
+   "elig": "check",
+   "hits": [
+    "payments",
+    "customer support",
+    "crm",
+    "requirements"
+   ],
+   "match": 70,
+   "excerpt": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. We are looking for a reliable, customer-focused Customer Service Representative to join our team. In this role, you will serve as the voice of our company, helping customers navigate products, resolve issues, and leave every interaction with a positive impression. SALARY:Â $3K Bi-W",
+   "new": true
+  },
+  {
+   "id": "6bcc9953de47",
+   "source": "Himalayas",
+   "src_kind": "board",
+   "title": "Production Support Engineer",
+   "company": "Hupo",
+   "location": "Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam",
+   "url": "https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api",
+   "posted": "2026-12-31T12:31:15Z",
    "age": 0,
    "kind": "Tech support",
    "elig": "check",
    "hits": [
-    "onboarding",
-    "saas",
-    "documentation",
-    "requirements"
+    "bug",
+    "jira",
+    "troubleshooting"
    ],
-   "match": 70,
-   "excerpt": "What this role actually is This is a hands-on operational role. Your customers are our employees. The work is a mix of live support, access administration, endpoint and MDM management, onboarding and offboarding, equipment logistics, and documentation, plus improving those processes so the same problems stop coming back. You will own requests end-to-end rath",
+   "match": 60,
+   "excerpt": "About Hupo We are an AI-native start-up building sales enablement products in the banking, financial services, and insurance industry; already trusted by dozens of enterprise customers (including Fortune 500 companies). Role at a Glance Title: Production Support Engineer Team: Engineering, reporting to the Director of Engineering Employment Type: Full-time L",
    "new": true
   },
   {
@@ -116,7 +135,7 @@
    "location": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "posted": "2026-12-17T00:32:23Z",
-   "age": 13,
+   "age": 14,
    "kind": "Customer success",
    "elig": "yes",
    "hits": [
@@ -128,22 +147,22 @@
    "new": true
   },
   {
-   "id": "f3b06587d495",
-   "source": "Jobicy",
-   "src_kind": "board",
-   "title": "Customer Service Representative ( French & English)",
-   "company": "Binance",
-   "location": "Portugal, Türkiye",
-   "url": "https://jobicy.com/jobs/173548-customer-service-representative-french-english-2",
-   "posted": "2026-12-30T19:02:44Z",
+   "id": "9891a03d6885",
+   "source": "Workable",
+   "src_kind": "employer",
+   "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+   "company": "SupportYourApp",
+   "location": "Remote Yamoussoukro, Yamoussoukro District, Côte d'Ivoire",
+   "url": "https://apply.workable.com/j/2E786E654F",
+   "posted": "2026-12-31T00:00:00Z",
    "age": 0,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
-    "payments"
+    "customer support"
    ],
    "match": 40,
-   "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offer",
+   "excerpt": "",
    "new": true
   },
   {
@@ -223,25 +242,6 @@
    "new": true
   },
   {
-   "id": "5605ecc8db23",
-   "source": "Remote OK",
-   "src_kind": "board",
-   "title": "$6K Monthly Customer Service Agent",
-   "company": "LaBottega USA",
-   "location": "",
-   "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
-   "posted": "2026-12-23T16:19:41Z",
-   "age": 7,
-   "kind": "Customer success",
-   "elig": "check",
-   "hits": [
-    "customer support"
-   ],
-   "match": 40,
-   "excerpt": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The target is to ensure excellent service standards, respond efficiently to customer ",
-   "new": true
-  },
-  {
    "id": "09a7a98a2d0f",
    "source": "Workable",
    "src_kind": "employer",
@@ -257,6 +257,23 @@
     "customer support"
    ],
    "match": 40,
+   "excerpt": "",
+   "new": true
+  },
+  {
+   "id": "59c272650cc9",
+   "source": "Workable",
+   "src_kind": "employer",
+   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
+   "company": "SupportYourApp",
+   "location": "Remote Moldova",
+   "url": "https://apply.workable.com/j/F434F1B474",
+   "posted": "2026-12-31T00:00:00Z",
+   "age": 0,
+   "kind": "Tech support",
+   "elig": "check",
+   "hits": [],
+   "match": 30,
    "excerpt": "",
    "new": true
   },
@@ -293,37 +310,20 @@
    "match": 30,
    "excerpt": "",
    "new": true
-  },
-  {
-   "id": "7a3a432683f4",
-   "source": "Workable",
-   "src_kind": "employer",
-   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
-   "company": "SupportYourApp",
-   "location": "Remote Almaty, Almaty Region, Kazakhstan",
-   "url": "https://apply.workable.com/j/0D07002955",
-   "posted": "2026-12-21T00:00:00Z",
-   "age": 10,
-   "kind": "Tech support",
-   "elig": "check",
-   "hits": [],
-   "match": 30,
-   "excerpt": "",
-   "new": true
   }
  ],
  "closed": [],
  "closed_ids": [],
  "stats": {
-  "fetched": 2757,
+  "fetched": 2760,
   "kept": 16,
   "dropped": {
-   "not a role you want": 1469,
-   "too old": 79,
-   "too senior or wrong field": 61,
-   "restricted to other countries": 18,
+   "not a role you want": 1447,
+   "too old": 78,
+   "too senior or wrong field": 59,
+   "restricted to other countries": 27,
    "looks like a scam": 3,
-   "not remote": 1023
+   "not remote": 1026
   },
   "scams": [
    "Technical Support Engineer (Laravel/PHP) at FansAPI (asks you to chat on a messaging app)",
