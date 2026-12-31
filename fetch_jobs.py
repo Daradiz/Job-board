@@ -96,8 +96,10 @@ def job(source, kind, jid, title, company, location, url, posted, desc="", remot
 # ---------- free public feeds ----------
 def src_remotive(cfg):
     out = []
-    for cat in cfg["sources"].get("remotive_categories", []):
-        d = fetch(f"remotive_{cat}", f"https://remotive.com/api/remote-jobs?category={cat}&limit=100") or {}
+    for cat in cfg["sources"].get("remotive_categories") or [None]:
+        name = f"remotive_{cat}" if cat else "remotive_all"
+        url = f"https://remotive.com/api/remote-jobs?category={cat}&limit=100" if cat else "https://remotive.com/api/remote-jobs?limit=500"
+        d = fetch(name, url) or {}
         for j in d.get("jobs", []):
             out.append(job("Remotive", "board", j["id"], j["title"], j["company_name"], j.get("candidate_required_location", ""),
                            j["url"], to_dt(j.get("publication_date")), j.get("description", ""), True, j.get("tags")))
