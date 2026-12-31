@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T00:11:46Z",
+ "generated": "2026-12-31T00:24:39Z",
  "jobs": [
   {
    "id": "cbbdec017588",
@@ -23,6 +23,28 @@
    ],
    "match": 90,
    "excerpt": "Lemonway est un établissement de paiement européen qui accompagne des marketplaces, plateformes de financement participatif et e-commerçants dans la gestion de leurs paiements, wallets et parcours KYC. Au sein de l’équipe Customer Services, le support L2 prend en charge les demandes techniques complexes qui nécessitent une investigation approfondie. L’équipe",
+   "new": true
+  },
+  {
+   "id": "06b2c03bfb9b",
+   "source": "Jobicy",
+   "src_kind": "board",
+   "title": "Service Desk/System Administrator",
+   "company": "Playson",
+   "location": "Ukraine",
+   "url": "https://jobicy.com/jobs/173290-service-desk-system-administrator-2",
+   "posted": "2026-12-30T00:26:03Z",
+   "age": 0,
+   "kind": "Tech support",
+   "elig": "check",
+   "hits": [
+    "onboarding",
+    "saas",
+    "documentation",
+    "requirements"
+   ],
+   "match": 70,
+   "excerpt": "What this role actually is This is a hands-on operational role. Your customers are our employees. The work is a mix of live support, access administration, endpoint and MDM management, onboarding and offboarding, equipment logistics, and documentation, plus improving those processes so the same problems stop coming back. You will own requests end-to-end rath",
    "new": true
   },
   {
@@ -83,6 +105,26 @@
    ],
    "match": 50,
    "excerpt": "At PetVet Care Centers, our mission is to improve the lives of animals and people â providing exceptional and compassionate care at every stage â for all the moments that matter. Because life is better with pets. We deliver the Ultimate Care Experience â every pet, every client, every time. That starts with a Culture of Care that supports our team memb",
+   "new": true
+  },
+  {
+   "id": "e3b2cd5a484a",
+   "source": "We Work Remotely",
+   "src_kind": "board",
+   "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
+   "company": "Working Solutions",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "2026-12-17T00:32:23Z",
+   "age": 13,
+   "kind": "Customer success",
+   "elig": "yes",
+   "hits": [
+    "customer support",
+    "requirements"
+   ],
+   "match": 50,
+   "excerpt": "Headquarters: Texas URL: https://jobs.workingsolutions.com/ Responsibilities No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. You will assist customers via various support channels including phone support with video chat capability and traditional ch",
    "new": true
   },
   {
@@ -200,6 +242,25 @@
    "new": true
   },
   {
+   "id": "09a7a98a2d0f",
+   "source": "Workable",
+   "src_kind": "employer",
+   "title": "(Native Dutch & English B2) Customer Support Specialist, short-term (remote)",
+   "company": "SupportYourApp",
+   "location": "Remote Paramaribo, Paramaribo District, Suriname",
+   "url": "https://apply.workable.com/j/F14EEBF691",
+   "posted": "2026-12-22T00:00:00Z",
+   "age": 9,
+   "kind": "Tech support",
+   "elig": "check",
+   "hits": [
+    "customer support"
+   ],
+   "match": 40,
+   "excerpt": "",
+   "new": true
+  },
+  {
    "id": "1164baa5b52d",
    "source": "Workable",
    "src_kind": "employer",
@@ -215,20 +276,54 @@
    "match": 30,
    "excerpt": "",
    "new": true
+  },
+  {
+   "id": "aaf9a56f2e48",
+   "source": "Workable",
+   "src_kind": "employer",
+   "title": "(English C1) Technical Support Consultant, VPS & Trading (Remote)",
+   "company": "SupportYourApp",
+   "location": "Remote Sofia, Sofia, Bulgaria",
+   "url": "https://apply.workable.com/j/3F8DC15B97",
+   "posted": "2026-12-22T00:00:00Z",
+   "age": 9,
+   "kind": "Tech support",
+   "elig": "check",
+   "hits": [],
+   "match": 30,
+   "excerpt": "",
+   "new": true
+  },
+  {
+   "id": "7a3a432683f4",
+   "source": "Workable",
+   "src_kind": "employer",
+   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
+   "company": "SupportYourApp",
+   "location": "Remote Almaty, Almaty Region, Kazakhstan",
+   "url": "https://apply.workable.com/j/0D07002955",
+   "posted": "2026-12-21T00:00:00Z",
+   "age": 10,
+   "kind": "Tech support",
+   "elig": "check",
+   "hits": [],
+   "match": 30,
+   "excerpt": "",
+   "new": true
   }
  ],
  "closed": [],
  "closed_ids": [],
  "stats": {
-  "fetched": 1916,
-  "kept": 11,
+  "fetched": 2757,
+  "kept": 16,
   "dropped": {
-   "not a role you want": 1284,
-   "too old": 139,
-   "too senior or wrong field": 54,
-   "restricted to other countries": 10,
+   "not a role you want": 1469,
+   "too old": 79,
+   "too senior or wrong field": 61,
+   "restricted to other countries": 18,
    "looks like a scam": 3,
-   "not remote": 385
+   "not remote": 1023
   },
   "scams": [
    "Technical Support Engineer (Laravel/PHP) at FansAPI (asks you to chat on a messaging app)",
@@ -237,6 +332,9 @@
   ]
  },
  "errors": [
+  "greenhouse_andela: HTTPError: HTTP Error 404: Not Found",
+  "greenhouse_sourcegraph: HTTPError: HTTP Error 404: Not Found",
+  "greenhouse_hotjar: HTTPError: HTTP Error 404: Not Found",
   "ashby_deel: HTTPError: HTTP Error 404: Not Found"
  ],
  "profile": {
@@ -286,5 +384,5 @@
   "helpdesk",
   "troubleshooting"
  ],
- "max_age_days": 7
+ "max_age_days": 14
 }
