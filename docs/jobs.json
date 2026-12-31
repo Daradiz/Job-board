@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:56:36Z",
+ "generated": "2026-12-31T00:11:46Z",
  "jobs": [
   {
    "id": "cbbdec017588",
@@ -54,7 +54,7 @@
    "location": "Remote Johannesburg, Gauteng, South Africa",
    "url": "https://apply.workable.com/j/D0A4C3C5AF",
    "posted": "2026-12-30T00:00:00Z",
-   "age": 0,
+   "age": 1,
    "kind": "Customer success",
    "elig": "yes",
    "hits": [
@@ -113,7 +113,7 @@
    "location": "Remote Tiranë, Tirana County, Albania",
    "url": "https://apply.workable.com/j/A389F56FE9",
    "posted": "2026-12-30T00:00:00Z",
-   "age": 0,
+   "age": 1,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -132,7 +132,7 @@
    "location": "Remote Buenos Aires, Buenos Aires, Argentina",
    "url": "https://apply.workable.com/j/75120990BF",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 1,
+   "age": 2,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -151,7 +151,7 @@
    "location": "Remote Mexico City, Mexico City, Mexico",
    "url": "https://apply.workable.com/j/BBB64B93B6",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 1,
+   "age": 2,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -170,7 +170,7 @@
    "location": "Remote Córdoba, Córdoba Province, Argentina",
    "url": "https://apply.workable.com/j/2CFD8E6D9B",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 1,
+   "age": 2,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -208,7 +208,7 @@
    "location": "Remote Mumbai, Maharashtra, India",
    "url": "https://apply.workable.com/j/FA2A0B8106",
    "posted": "2026-12-28T00:00:00Z",
-   "age": 2,
+   "age": 3,
    "kind": "Tech support",
    "elig": "check",
    "hits": [],
@@ -220,10 +220,10 @@
  "closed": [],
  "closed_ids": [],
  "stats": {
-  "fetched": 1915,
+  "fetched": 1916,
   "kept": 11,
   "dropped": {
-   "not a role you want": 1283,
+   "not a role you want": 1284,
    "too old": 139,
    "too senior or wrong field": 54,
    "restricted to other countries": 10,
