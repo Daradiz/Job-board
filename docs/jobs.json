@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:45:22Z",
+ "generated": "2027-01-01T21:38:15Z",
  "jobs": [
   {
    "id": "d479a0c57f28",
@@ -27,28 +27,6 @@
    "new": true
   },
   {
-   "id": "d2a695ec61a8",
-   "source": "Arbeitnow",
-   "src_kind": "board",
-   "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-   "company": "Timetoact Group",
-   "location": "Remote, Köln",
-   "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-   "posted": "2026-12-31T21:32:35Z",
-   "age": 0,
-   "kind": "QA",
-   "elig": "check",
-   "hits": [
-    "defect",
-    "jira",
-    "sql",
-    "testing"
-   ],
-   "match": 70,
-   "excerpt": "Begleite unsere Kunden auf ihrem Weg in die Digitalisierung! Wofür wir dich suchen Millionen Menschen verlassen sich darauf, dass digitale Prozesse und der Datenaustausch zwischen Behörden zuverlässig und sicher funktionieren. Als Teil unseres Center of Excellence Software Quality Assurance & Test Management gestaltest du gemeinsam mit unseren Kunden die Qua",
-   "new": true
-  },
-  {
    "id": "ec7d370f957f",
    "source": "Arbeitnow",
    "src_kind": "board",
@@ -57,7 +35,7 @@
    "location": "Remote, Remote job",
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
    "posted": "2026-12-31T18:31:33Z",
-   "age": 0,
+   "age": 1,
    "kind": "QA",
    "elig": "check",
    "hits": [
@@ -79,7 +57,7 @@
    "location": "",
    "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
    "posted": "2026-12-23T16:19:41Z",
-   "age": 8,
+   "age": 9,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -121,7 +99,7 @@
    "location": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "posted": "2026-12-30T19:11:10Z",
-   "age": 1,
+   "age": 2,
    "kind": "Customer success",
    "elig": "yes",
    "hits": [
@@ -161,7 +139,7 @@
    "location": "Memphis",
    "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
    "posted": "2026-12-23T16:00:15Z",
-   "age": 8,
+   "age": 9,
    "kind": "Tech support",
    "elig": "check",
    "hits": [
@@ -268,23 +246,6 @@
    "new": true
   },
   {
-   "id": "3f982163c55b",
-   "source": "Himalayas",
-   "src_kind": "board",
-   "title": "Customer Service Advisor - Bilingual (English & French) (Any Location, Any Locat",
-   "company": "Foundever",
-   "location": "Morocco",
-   "url": "https://himalayas.app/companies/foundever/jobs/customer-service-advisor-bilingual-english-french-any-location-any-locat-7565680085?utm_source=api",
-   "posted": "2027-01-01T12:10:49Z",
-   "age": 0,
-   "kind": "Customer success",
-   "elig": "check",
-   "hits": [],
-   "match": 30,
-   "excerpt": "As a Bilingual Customer Service Advisor, you will manage calls and/or emails in both English and French, ensuring an exceptional customer experience in every interaction. Your main responsibility is to provide accurate information and handle inquiries and complaints with professionalism, empathy, and efficiency. As customer service is at the heart of our bus",
-   "new": true
-  },
-  {
    "id": "59c272650cc9",
    "source": "Workable",
    "src_kind": "employer",
@@ -349,15 +310,15 @@
   "a7ed5b4726e5"
  ],
  "stats": {
-  "fetched": 2757,
-  "kept": 17,
+  "fetched": 2368,
+  "kept": 15,
   "dropped": {
-   "not a role you want": 1448,
-   "too old": 79,
-   "restricted to other countries": 22,
-   "too senior or wrong field": 53,
+   "not a role you want": 1139,
+   "too old": 74,
+   "restricted to other countries": 29,
+   "too senior or wrong field": 50,
    "looks like a scam": 3,
-   "not remote": 1035
+   "not remote": 958
   },
   "scams": [
    "Technical Support Engineer (Laravel/PHP) at FansAPI (asks you to chat on a messaging app)",
@@ -369,6 +330,7 @@
   "greenhouse_andela: HTTPError: HTTP Error 404: Not Found",
   "greenhouse_sourcegraph: HTTPError: HTTP Error 404: Not Found",
   "greenhouse_hotjar: HTTPError: HTTP Error 404: Not Found",
+  "lever_weloglobal: TimeoutError: The read operation timed out",
   "ashby_deel: HTTPError: HTTP Error 404: Not Found"
  ],
  "profile": {
