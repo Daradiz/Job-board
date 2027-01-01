@@ -1,6 +1,53 @@
 {
- "generated": "2026-12-31T21:15:46Z",
+ "generated": "2027-01-01T14:45:22Z",
  "jobs": [
+  {
+   "id": "d479a0c57f28",
+   "source": "We Work Remotely",
+   "src_kind": "board",
+   "title": "Customer Implementation Analyst",
+   "company": "POS+",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "2026-12-31T22:23:37Z",
+   "age": 0,
+   "kind": "Implementation",
+   "elig": "yes",
+   "hits": [
+    "payments",
+    "implementation",
+    "onboarding",
+    "documentation",
+    "qa",
+    "testing",
+    "troubleshooting"
+   ],
+   "match": 100,
+   "excerpt": "Headquarters: Remote / USA URL: https://www.posplus.org/ Location: Remote (US Time Zones) Employment Type: Independent Contractor Schedule: 8-hour shift w/ breaks (rotating coverage, 7:00 AM – 7:00 PM CT window) Compensation: $15 / hour Reports To: Head of Operations Company: POS+ (posplus.org) About POS+ POS+ separates business software from payments so mer",
+   "new": true
+  },
+  {
+   "id": "d2a695ec61a8",
+   "source": "Arbeitnow",
+   "src_kind": "board",
+   "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
+   "company": "Timetoact Group",
+   "location": "Remote, Köln",
+   "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
+   "posted": "2026-12-31T21:32:35Z",
+   "age": 0,
+   "kind": "QA",
+   "elig": "check",
+   "hits": [
+    "defect",
+    "jira",
+    "sql",
+    "testing"
+   ],
+   "match": 70,
+   "excerpt": "Begleite unsere Kunden auf ihrem Weg in die Digitalisierung! Wofür wir dich suchen Millionen Menschen verlassen sich darauf, dass digitale Prozesse und der Datenaustausch zwischen Behörden zuverlässig und sicher funktionieren. Als Teil unseres Center of Excellence Software Quality Assurance & Test Management gestaltest du gemeinsam mit unseren Kunden die Qua",
+   "new": true
+  },
   {
    "id": "ec7d370f957f",
    "source": "Arbeitnow",
@@ -43,26 +90,26 @@
    ],
    "match": 70,
    "excerpt": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. We are looking for a reliable, customer-focused Customer Service Representative to join our team. In this role, you will serve as the voice of our company, helping customers navigate products, resolve issues, and leave every interaction with a positive impression. SALARY:Â $3K Bi-W",
-   "new": true
+   "new": false
   },
   {
-   "id": "558ae056f55f",
-   "source": "Himalayas",
+   "id": "094537042346",
+   "source": "We Work Remotely",
    "src_kind": "board",
-   "title": "Customer Success Specialist with Coffee Experience - Remote/Worldwide",
-   "company": "Pro Coffee Gear",
-   "location": "Guatemala",
-   "url": "https://himalayas.app/companies/pro-coffee-gear/jobs/customer-success-specialist-with-coffee-experience-remote-worldwide-1467685772?utm_source=api",
-   "posted": "2026-12-31T19:35:46Z",
+   "title": "Customer Care Representative",
+   "company": "Resolv.Global",
+   "location": "North America Only",
+   "url": "https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "2027-01-01T01:15:03Z",
    "age": 0,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
-    "onboarding",
-    "customer success"
+    "payments",
+    "requirements"
    ],
    "match": 50,
-   "excerpt": "Job Title: Customer Success Specialist Location: Remote (Global) Company: Pro Coffee Gear Pro Coffee Gear is a rapidly growing e-commerce company at the forefront of the coffee equipment industry. We are seeking an experienced and proactive Customer Success Specialist to lead and evolve our global customer experience function. This strategic role is essentia",
+   "excerpt": "Headquarters: Querétaro, Querétaro, Mexico URL: https://resolv.global ﻿We are seeking customer-focused and dependable Customer Care Representatives to join our growing remote team. In this role, you will support customers across phone, email, webchat, and social channels , helping resolve inquiries related to orders, billing, product information, returns, an",
    "new": true
   },
   {
@@ -83,7 +130,7 @@
    ],
    "match": 50,
    "excerpt": "Headquarters: USA URL: https://modsquad.com/ We Could Use Someone Like You in Our Crew. Note: Candidates may reside in any country, provided they are legally authorized to work in their country of residence. ModSquad has partnered with a leading music streaming platform and is looking for experienced Customer Support Advisors to join our fully remote team! W",
-   "new": true
+   "new": false
   },
   {
    "id": "03d15d5cc572",
@@ -94,7 +141,7 @@
    "location": "Remote Johannesburg, Gauteng, South Africa",
    "url": "https://apply.workable.com/j/D0A4C3C5AF",
    "posted": "2026-12-30T00:00:00Z",
-   "age": 1,
+   "age": 2,
    "kind": "Customer success",
    "elig": "yes",
    "hits": [
@@ -103,7 +150,7 @@
    ],
    "match": 50,
    "excerpt": "",
-   "new": true
+   "new": false
   },
   {
    "id": "3cd6fe34a5de",
@@ -123,27 +170,7 @@
    ],
    "match": 50,
    "excerpt": "At PetVet Care Centers, our mission is to improve the lives of animals and people â providing exceptional and compassionate care at every stage â for all the moments that matter. Because life is better with pets. We deliver the Ultimate Care Experience â every pet, every client, every time. That starts with a Culture of Care that supports our team memb",
-   "new": true
-  },
-  {
-   "id": "e3b2cd5a484a",
-   "source": "We Work Remotely",
-   "src_kind": "board",
-   "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
-   "company": "Working Solutions",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "2026-12-17T00:32:23Z",
-   "age": 14,
-   "kind": "Customer success",
-   "elig": "yes",
-   "hits": [
-    "customer support",
-    "requirements"
-   ],
-   "match": 50,
-   "excerpt": "Headquarters: Texas URL: https://jobs.workingsolutions.com/ Responsibilities No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. You will assist customers via various support channels including phone support with video chat capability and traditional ch",
-   "new": true
+   "new": false
   },
   {
    "id": "9891a03d6885",
@@ -154,25 +181,6 @@
    "location": "Remote Yamoussoukro, Yamoussoukro District, Côte d'Ivoire",
    "url": "https://apply.workable.com/j/2E786E654F",
    "posted": "2026-12-31T00:00:00Z",
-   "age": 0,
-   "kind": "Customer success",
-   "elig": "check",
-   "hits": [
-    "customer support"
-   ],
-   "match": 40,
-   "excerpt": "",
-   "new": true
-  },
-  {
-   "id": "a7ed5b4726e5",
-   "source": "Workable",
-   "src_kind": "employer",
-   "title": "(English C1) Customer Support Consultant (EMEA, Remote)",
-   "company": "SupportYourApp",
-   "location": "Remote Tiranë, Tirana County, Albania",
-   "url": "https://apply.workable.com/j/A389F56FE9",
-   "posted": "2026-12-30T00:00:00Z",
    "age": 1,
    "kind": "Customer success",
    "elig": "check",
@@ -192,7 +200,7 @@
    "location": "Remote Buenos Aires, Buenos Aires, Argentina",
    "url": "https://apply.workable.com/j/75120990BF",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 2,
+   "age": 3,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -200,7 +208,7 @@
    ],
    "match": 40,
    "excerpt": "",
-   "new": true
+   "new": false
   },
   {
    "id": "4685b53b7b88",
@@ -211,7 +219,7 @@
    "location": "Remote Mexico City, Mexico City, Mexico",
    "url": "https://apply.workable.com/j/BBB64B93B6",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 2,
+   "age": 3,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -219,7 +227,7 @@
    ],
    "match": 40,
    "excerpt": "",
-   "new": true
+   "new": false
   },
   {
    "id": "416f8f0b9457",
@@ -230,7 +238,7 @@
    "location": "Remote Córdoba, Córdoba Province, Argentina",
    "url": "https://apply.workable.com/j/2CFD8E6D9B",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 2,
+   "age": 3,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -238,7 +246,7 @@
    ],
    "match": 40,
    "excerpt": "",
-   "new": true
+   "new": false
   },
   {
    "id": "09a7a98a2d0f",
@@ -249,7 +257,7 @@
    "location": "Remote Paramaribo, Paramaribo District, Suriname",
    "url": "https://apply.workable.com/j/F14EEBF691",
    "posted": "2026-12-22T00:00:00Z",
-   "age": 9,
+   "age": 10,
    "kind": "Tech support",
    "elig": "check",
    "hits": [
@@ -257,6 +265,23 @@
    ],
    "match": 40,
    "excerpt": "",
+   "new": true
+  },
+  {
+   "id": "3f982163c55b",
+   "source": "Himalayas",
+   "src_kind": "board",
+   "title": "Customer Service Advisor - Bilingual (English & French) (Any Location, Any Locat",
+   "company": "Foundever",
+   "location": "Morocco",
+   "url": "https://himalayas.app/companies/foundever/jobs/customer-service-advisor-bilingual-english-french-any-location-any-locat-7565680085?utm_source=api",
+   "posted": "2027-01-01T12:10:49Z",
+   "age": 0,
+   "kind": "Customer success",
+   "elig": "check",
+   "hits": [],
+   "match": 30,
+   "excerpt": "As a Bilingual Customer Service Advisor, you will manage calls and/or emails in both English and French, ensuring an exceptional customer experience in every interaction. Your main responsibility is to provide accurate information and handle inquiries and complaints with professionalism, empathy, and efficiency. As customer service is at the heart of our bus",
    "new": true
   },
   {
@@ -268,7 +293,7 @@
    "location": "Remote Moldova",
    "url": "https://apply.workable.com/j/F434F1B474",
    "posted": "2026-12-31T00:00:00Z",
-   "age": 0,
+   "age": 1,
    "kind": "Tech support",
    "elig": "check",
    "hits": [],
@@ -285,13 +310,13 @@
    "location": "Remote Mumbai, Maharashtra, India",
    "url": "https://apply.workable.com/j/FA2A0B8106",
    "posted": "2026-12-28T00:00:00Z",
-   "age": 3,
+   "age": 4,
    "kind": "Tech support",
    "elig": "check",
    "hits": [],
    "match": 30,
    "excerpt": "",
-   "new": true
+   "new": false
   },
   {
    "id": "aaf9a56f2e48",
@@ -302,7 +327,7 @@
    "location": "Remote Sofia, Sofia, Bulgaria",
    "url": "https://apply.workable.com/j/3F8DC15B97",
    "posted": "2026-12-22T00:00:00Z",
-   "age": 9,
+   "age": 10,
    "kind": "Tech support",
    "elig": "check",
    "hits": [],
@@ -311,18 +336,28 @@
    "new": true
   }
  ],
- "closed": [],
- "closed_ids": [],
+ "closed": [
+  {
+   "id": "a7ed5b4726e5",
+   "title": "(English C1) Customer Support Consultant (EMEA, Remote)",
+   "company": "SupportYourApp",
+   "url": "https://apply.workable.com/j/A389F56FE9",
+   "closed_on": "2027-01-01"
+  }
+ ],
+ "closed_ids": [
+  "a7ed5b4726e5"
+ ],
  "stats": {
-  "fetched": 2768,
-  "kept": 16,
+  "fetched": 2757,
+  "kept": 17,
   "dropped": {
-   "not a role you want": 1438,
-   "too old": 78,
-   "restricted to other countries": 27,
-   "too senior or wrong field": 57,
+   "not a role you want": 1448,
+   "too old": 79,
+   "restricted to other countries": 22,
+   "too senior or wrong field": 53,
    "looks like a scam": 3,
-   "not remote": 1045
+   "not remote": 1035
   },
   "scams": [
    "Technical Support Engineer (Laravel/PHP) at FansAPI (asks you to chat on a messaging app)",

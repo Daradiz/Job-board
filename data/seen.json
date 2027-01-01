@@ -21,12 +21,13 @@
   "last_seen": "2026-12-31",
   "title": "(English C1) Customer Support Consultant (EMEA, Remote)",
   "company": "SupportYourApp",
-  "url": "https://apply.workable.com/j/A389F56FE9"
+  "url": "https://apply.workable.com/j/A389F56FE9",
+  "closed_on": "2027-01-01"
  },
  "7e9d921514d5": {
   "first_seen": "2026-12-30",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(English C1) Customer Support Consultant (LATAM, remote)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/75120990BF"
@@ -34,7 +35,7 @@
  "4685b53b7b88": {
   "first_seen": "2026-12-30",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(English C1) Customer Support Consultant (remote)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/BBB64B93B6"
@@ -42,7 +43,7 @@
  "1164baa5b52d": {
   "first_seen": "2026-12-30",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(English C1, remote) Technical Support Consultant, Networking (Global)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/FA2A0B8106"
@@ -50,7 +51,7 @@
  "03d15d5cc572": {
   "first_seen": "2026-12-30",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(Fluent English) Customer Support Consultant, SaaS (Remote)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/D0A4C3C5AF",
@@ -59,7 +60,7 @@
  "416f8f0b9457": {
   "first_seen": "2026-12-30",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "Creator Sourcing & Onboarding Specialist (LATAM, remotely)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/2CFD8E6D9B"
@@ -74,7 +75,7 @@
  "aaf9a56f2e48": {
   "first_seen": "2026-12-31",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(English C1) Technical Support Consultant, VPS & Trading (Remote)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/3F8DC15B97"
@@ -82,7 +83,7 @@
  "7a3a432683f4": {
   "first_seen": "2026-12-31",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/0D07002955"
@@ -90,7 +91,7 @@
  "09a7a98a2d0f": {
   "first_seen": "2026-12-31",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(Native Dutch & English B2) Customer Support Specialist, short-term (remote)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/F14EEBF691"
@@ -104,7 +105,7 @@
  "9891a03d6885": {
   "first_seen": "2026-12-31",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/2E786E654F"
@@ -112,7 +113,7 @@
  "59c272650cc9": {
   "first_seen": "2026-12-31",
   "key": "workable:supportyourapp",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
   "company": "SupportYourApp",
   "url": "https://apply.workable.com/j/F434F1B474"
@@ -122,5 +123,18 @@
  },
  "558ae056f55f": {
   "first_seen": "2026-12-31"
+ },
+ "d479a0c57f28": {
+  "first_seen": "2027-01-01",
+  "notified": true
+ },
+ "094537042346": {
+  "first_seen": "2027-01-01"
+ },
+ "d2a695ec61a8": {
+  "first_seen": "2027-01-01"
+ },
+ "3f982163c55b": {
+  "first_seen": "2027-01-01"
  }
 }
