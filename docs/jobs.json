@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:38:15Z",
+ "generated": "2027-01-02T13:20:09Z",
  "jobs": [
   {
    "id": "d479a0c57f28",
@@ -10,7 +10,7 @@
    "location": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "posted": "2026-12-31T22:23:37Z",
-   "age": 0,
+   "age": 1,
    "kind": "Implementation",
    "elig": "yes",
    "hits": [
@@ -24,6 +24,30 @@
    ],
    "match": 100,
    "excerpt": "Headquarters: Remote / USA URL: https://www.posplus.org/ Location: Remote (US Time Zones) Employment Type: Independent Contractor Schedule: 8-hour shift w/ breaks (rotating coverage, 7:00 AM – 7:00 PM CT window) Compensation: $15 / hour Reports To: Head of Operations Company: POS+ (posplus.org) About POS+ POS+ separates business software from payments so mer",
+   "new": true
+  },
+  {
+   "id": "f08406ef04ef",
+   "source": "Jobicy",
+   "src_kind": "board",
+   "title": "Support Engineer (EMEA)",
+   "company": "Supabase",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/174517-support-engineer-emea-2",
+   "posted": "2027-01-02T05:45:28Z",
+   "age": 0,
+   "kind": "Tech support",
+   "elig": "yes",
+   "hits": [
+    "test cases",
+    "sql",
+    "implementation",
+    "customer support",
+    "documentation",
+    "testing"
+   ],
+   "match": 90,
+   "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking Support Engineers to provide world-class developer support for anyone experiencing ",
    "new": true
   },
   {
@@ -46,7 +70,7 @@
    ],
    "match": 70,
    "excerpt": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die",
-   "new": true
+   "new": false
   },
   {
    "id": "5605ecc8db23",
@@ -71,6 +95,27 @@
    "new": false
   },
   {
+   "id": "2d5433548ca8",
+   "source": "Himalayas",
+   "src_kind": "board",
+   "title": "Associate, Customer Success (Advisor) (Japanese)",
+   "company": "Concentrix",
+   "location": "Malaysia",
+   "url": "https://himalayas.app/companies/concentrix/jobs/associate-customer-success-advisor-japanese?utm_source=api",
+   "posted": "2027-01-02T08:58:04Z",
+   "age": 0,
+   "kind": "Customer success",
+   "elig": "check",
+   "hits": [
+    "customer success",
+    "crm",
+    "requirements"
+   ],
+   "match": 60,
+   "excerpt": "Job Title: Associate, Customer Success (Advisor) (Japanese) Job Description The Associate Customer Success Specialist supports an existing customer base to cultivate and build strong customer relationships over the customer lifecycle while ensuring customer satisfaction and engagement. This role is responsible for developing an excellent level of product or ",
+   "new": true
+  },
+  {
    "id": "094537042346",
    "source": "We Work Remotely",
    "src_kind": "board",
@@ -79,7 +124,7 @@
    "location": "North America Only",
    "url": "https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "posted": "2027-01-01T01:15:03Z",
-   "age": 0,
+   "age": 1,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -119,7 +164,7 @@
    "location": "Remote Johannesburg, Gauteng, South Africa",
    "url": "https://apply.workable.com/j/D0A4C3C5AF",
    "posted": "2026-12-30T00:00:00Z",
-   "age": 2,
+   "age": 3,
    "kind": "Customer success",
    "elig": "yes",
    "hits": [
@@ -151,16 +196,16 @@
    "new": false
   },
   {
-   "id": "9891a03d6885",
+   "id": "0716b75ba606",
    "source": "Workable",
    "src_kind": "employer",
-   "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+   "title": "(English C2/native) Customer Support Specialist, Fraud & Disputes (remotely)",
    "company": "SupportYourApp",
-   "location": "Remote Yamoussoukro, Yamoussoukro District, Côte d'Ivoire",
-   "url": "https://apply.workable.com/j/2E786E654F",
-   "posted": "2026-12-31T00:00:00Z",
-   "age": 1,
-   "kind": "Customer success",
+   "location": "Remote San José, San José Province, Costa Rica",
+   "url": "https://apply.workable.com/j/DFDDF5533C",
+   "posted": "2027-01-02T00:00:00Z",
+   "age": 0,
+   "kind": "Tech support",
    "elig": "check",
    "hits": [
     "customer support"
@@ -178,26 +223,7 @@
    "location": "Remote Buenos Aires, Buenos Aires, Argentina",
    "url": "https://apply.workable.com/j/75120990BF",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 3,
-   "kind": "Customer success",
-   "elig": "check",
-   "hits": [
-    "customer support"
-   ],
-   "match": 40,
-   "excerpt": "",
-   "new": false
-  },
-  {
-   "id": "4685b53b7b88",
-   "source": "Workable",
-   "src_kind": "employer",
-   "title": "(English C1) Customer Support Consultant (remote)",
-   "company": "SupportYourApp",
-   "location": "Remote Mexico City, Mexico City, Mexico",
-   "url": "https://apply.workable.com/j/BBB64B93B6",
-   "posted": "2026-12-29T00:00:00Z",
-   "age": 3,
+   "age": 4,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -216,7 +242,7 @@
    "location": "Remote Córdoba, Córdoba Province, Argentina",
    "url": "https://apply.workable.com/j/2CFD8E6D9B",
    "posted": "2026-12-29T00:00:00Z",
-   "age": 3,
+   "age": 4,
    "kind": "Customer success",
    "elig": "check",
    "hits": [
@@ -235,7 +261,7 @@
    "location": "Remote Paramaribo, Paramaribo District, Suriname",
    "url": "https://apply.workable.com/j/F14EEBF691",
    "posted": "2026-12-22T00:00:00Z",
-   "age": 10,
+   "age": 11,
    "kind": "Tech support",
    "elig": "check",
    "hits": [
@@ -243,7 +269,7 @@
    ],
    "match": 40,
    "excerpt": "",
-   "new": true
+   "new": false
   },
   {
    "id": "59c272650cc9",
@@ -254,13 +280,13 @@
    "location": "Remote Moldova",
    "url": "https://apply.workable.com/j/F434F1B474",
    "posted": "2026-12-31T00:00:00Z",
-   "age": 1,
+   "age": 2,
    "kind": "Tech support",
    "elig": "check",
    "hits": [],
    "match": 30,
    "excerpt": "",
-   "new": true
+   "new": false
   },
   {
    "id": "1164baa5b52d",
@@ -271,7 +297,7 @@
    "location": "Remote Mumbai, Maharashtra, India",
    "url": "https://apply.workable.com/j/FA2A0B8106",
    "posted": "2026-12-28T00:00:00Z",
-   "age": 4,
+   "age": 5,
    "kind": "Tech support",
    "elig": "check",
    "hits": [],
@@ -288,13 +314,13 @@
    "location": "Remote Sofia, Sofia, Bulgaria",
    "url": "https://apply.workable.com/j/3F8DC15B97",
    "posted": "2026-12-22T00:00:00Z",
-   "age": 10,
+   "age": 11,
    "kind": "Tech support",
    "elig": "check",
    "hits": [],
    "match": 30,
    "excerpt": "",
-   "new": true
+   "new": false
   }
  ],
  "closed": [
@@ -304,21 +330,37 @@
    "company": "SupportYourApp",
    "url": "https://apply.workable.com/j/A389F56FE9",
    "closed_on": "2027-01-01"
+  },
+  {
+   "id": "4685b53b7b88",
+   "title": "(English C1) Customer Support Consultant (remote)",
+   "company": "SupportYourApp",
+   "url": "https://apply.workable.com/j/BBB64B93B6",
+   "closed_on": "2027-01-02"
+  },
+  {
+   "id": "9891a03d6885",
+   "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+   "company": "SupportYourApp",
+   "url": "https://apply.workable.com/j/2E786E654F",
+   "closed_on": "2027-01-02"
   }
  ],
  "closed_ids": [
-  "a7ed5b4726e5"
+  "a7ed5b4726e5",
+  "4685b53b7b88",
+  "9891a03d6885"
  ],
  "stats": {
-  "fetched": 2368,
-  "kept": 15,
+  "fetched": 2739,
+  "kept": 16,
   "dropped": {
-   "not a role you want": 1139,
-   "too old": 74,
-   "restricted to other countries": 29,
-   "too senior or wrong field": 50,
+   "not a role you want": 1438,
+   "too old": 77,
+   "restricted to other countries": 25,
+   "too senior or wrong field": 49,
    "looks like a scam": 3,
-   "not remote": 958
+   "not remote": 1035
   },
   "scams": [
    "Technical Support Engineer (Laravel/PHP) at FansAPI (asks you to chat on a messaging app)",
@@ -330,7 +372,6 @@
   "greenhouse_andela: HTTPError: HTTP Error 404: Not Found",
   "greenhouse_sourcegraph: HTTPError: HTTP Error 404: Not Found",
   "greenhouse_hotjar: HTTPError: HTTP Error 404: Not Found",
-  "lever_weloglobal: TimeoutError: The read operation timed out",
   "ashby_deel: HTTPError: HTTP Error 404: Not Found"
  ],
  "profile": {
